@@ -1,2 +1,2 @@
 - [Journal](journals)
-- [Features](pages/Features.md)
+- [[pages/Features]]
