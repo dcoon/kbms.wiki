@@ -1,2 +1,2 @@
-- [Journal](journal)
+- [Journal](journals)
 - [[Features]]
