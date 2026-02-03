@@ -1,2 +1,2 @@
-- [Journal](journals)
-- [Features](/pages/Features)
+- [[journals/2026-01-19]]
+- [[pages/Features]]
