@@ -35,6 +35,7 @@
  ;;   journal directory to match the new format.
  ;; Default value: "yyyy_MM_dd"
  ;; :journal/file-name-format "yyyy_MM_dd"
+ :journal/file-name-format "yyyy-MM-dd"
 
  ;; Enable tooltip preview on hover.
  ;; Default value: true
@@ -68,10 +69,11 @@
  ;; Enable flashcards.
  ;; Default value: true
  ;; :feature/enable-flashcards? true
+ :feature/enable-flashcards? false
 
  ;; Enable whiteboards.
  ;; Default value: true
- ;; :feature/enable-whiteboards? true
+ :feature/enable-whiteboards? false
 
  ;; Disable the journal's built-in 'Scheduled tasks and deadlines' query.
  ;; Default value: false
@@ -137,10 +139,11 @@
  ;; Set the default location for storing notes.
  ;; Default value: "pages"
  ;; :pages-directory "pages"
+ :pages-directory "."
 
  ;; Set the default location for storing journals.
  ;; Default value: "journals"
- ;; :journals-directory "journals"
+ :journals-directory "."
 
  ;; Set the default location for storing whiteboards.
  ;; Default value: "whiteboards"
