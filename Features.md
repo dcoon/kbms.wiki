@@ -5,8 +5,10 @@
 	- English only
 - Possible Additional Features
 	- Remember "connected" batteries and auto connect and summarize on app startup
-	- Connect to batteries in background and alert if out of range plus keep history
+	- Connect to batteries in background and alert if out of range 
+	- History with graphs and export
 	- Battery bank configurations to support 24V or multiple banks
 	- Additional BMSs beyond KiloVault
 	- Internationalization (other languages)
 	- Victron integration
+	- Light and dark themes
