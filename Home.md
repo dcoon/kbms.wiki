@@ -13,6 +13,7 @@ Welcome to the kbms wiki!
 	- Development
 		- [x] Basic app running in dev, emulator, and physical device (Android only)
 		- [doing] Emulator connecting to battery via BLE
+		- [ ] App on phys device to battery via BLE
 		- [ ] Add MVP [[Features]]
 	- Testing
 		- [ ] Build and deploy to iOS (emulator?)
