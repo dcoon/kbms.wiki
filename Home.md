@@ -15,6 +15,11 @@ Welcome to the kbms wiki!
 		- [doing] Emulator connecting to battery via BLE
 		- [ ] App on phys device to battery via BLE
 		- [ ] Add MVP [[Features]]
+			- [ ] Dashboard (Home screen)
+			- [ ] Scan and add battery
+			- [ ] Battery detail
+			- [ ] Settings
+			- [ ] Oops, send a bug report
 	- Testing
 		- [ ] Build and deploy to iOS (emulator?)
 		- [ ] Dev build test on Travis and Andre's phones
