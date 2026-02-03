@@ -1,2 +1,3 @@
-- [[journals/2026-01-19]]
-- [[pages/Features]]
+- [[Features]]
+- [[Wireframes]]
+- [[Source]]
