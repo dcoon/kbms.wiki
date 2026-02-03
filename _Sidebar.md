@@ -1,3 +1,4 @@
+- [[Home]]
 - [[Features]]
 - [[Wireframes]]
 - [Source](https://github.com/dcoon/kbms)
