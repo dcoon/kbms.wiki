@@ -1,1 +1,12 @@
-- Cross Platform
+- Minimum Viable Product (MVP)
+	- Duplicate KiloVault app features, except:
+		- Any exclusions?
+	- Deployed to iOS and Android app stores
+	- English only
+- Possible Additional Features
+	- Remember "connected" batteries and auto connect and summarize on app startup
+	- Connect to batteries in background and alert if out of range plus keep history
+	- Battery bank configurations to support 24V or multiple banks
+	- Additional BMSs beyond KiloVault
+	- Internationalization (other languages)
+	- Victron integration
