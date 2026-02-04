@@ -2,7 +2,7 @@ Welcome to the kbms wiki!
 
 - [[Features]]
 - [[Wireframes]]
-- [Source](https://github.com/dcoon/kbms/wiki)
+- [Source](https://github.com/dcoon/kbms)
 - Plan
 	- Ramp Up
 		- [x] KiloVault app running on my Android
